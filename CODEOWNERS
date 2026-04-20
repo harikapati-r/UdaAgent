@@ -1,0 +1,22 @@
+# This file defines the code owners for the UdaPlay AI Agent Project
+# These users will be automatically requested for review when PRs are opened.
+
+# Global Owners
+* @harika
+
+# Library components
+/lib/ @harika
+
+# Jupyter notebooks
+*.ipynb @harika
+
+# Documentation
+README.md @harika
+LICENSE.md @harika
+
+# Game data
+/games/ @harika
+
+# Configuration files
+requirements.txt @harika
+.gitignore @harika
